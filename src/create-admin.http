@@ -1,0 +1,11 @@
+POST http://localhost:3000/users/register
+Content-Type: application/json
+
+{
+  "fullName": "Admin User",
+  "birthDate": "1990-01-01",
+  "email": "admin@test.com",
+  "password": "admin123",
+  "role": "admin",
+  "status": "active"
+}
